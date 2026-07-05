@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Unit" load_steps=3 format=3 uid="uid://71xh700y5ro5"]
+
+[ext_resource type="PackedScene" uid="uid://cfxacsgtyt8sg" path="res://elements/archer_man/MiniArcherMan.tscn" id="1_j8a33"]
+[ext_resource type="Script" path="res://model/unit.gd" id="2_s676k"]
+
+[resource]
+script = ExtResource("2_s676k")
+name = "archer_man"
+scene = ExtResource("1_j8a33")

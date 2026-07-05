@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Unit" load_steps=3 format=3 uid="uid://bjqx1m1o4m7he"]
+
+[ext_resource type="Script" path="res://model/unit.gd" id="1_1dihn"]
+[ext_resource type="PackedScene" uid="uid://cryxt2jmhun5o" path="res://MinifolksHumans/Outline/MiniSpearMan.tscn" id="1_c5x8k"]
+
+[resource]
+script = ExtResource("1_1dihn")
+name = "spear_man"
+scene = ExtResource("1_c5x8k")

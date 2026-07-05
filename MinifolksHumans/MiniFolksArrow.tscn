@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://crg8vk41jlqki"]
+
+[ext_resource type="Texture2D" uid="uid://bds7l8nxv2svi" path="res://MinifolksHumans/HumansProjectiles.png" id="1_pqkqm"]
+
+[node name="MiniFolksArrow" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_pqkqm")
+region_enabled = true
+region_rect = Rect2(16, 0, 16, 16)

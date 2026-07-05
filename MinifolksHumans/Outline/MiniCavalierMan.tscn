@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://bfj865l5cllro"]
+
+[ext_resource type="Script" path="res://MinifolksHumans/human.gd" id="1_j36vc"]
+[ext_resource type="SpriteFrames" uid="uid://yf3gct32t1m3" path="res://MinifolksHumans/Outline/MiniCavalierMan.tres" id="2_2aqar"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7hsk2"]
+radius = 4.0
+height = 10.0
+
+[node name="MiniCavalierMan" type="CharacterBody2D"]
+script = ExtResource("1_j36vc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -5)
+shape = SubResource("CapsuleShape2D_7hsk2")
+debug_color = Color(0.0092515, 0.592624, 0.739268, 0.42)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -16)
+sprite_frames = ExtResource("2_2aqar")
+frame_progress = 0.521408
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_AnimatedSprite2D_animation_finished"]

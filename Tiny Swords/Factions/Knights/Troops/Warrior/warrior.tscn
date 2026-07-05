@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://b574hujw84x81"]
+
+[ext_resource type="SpriteFrames" uid="uid://c2jbecw6g3161" path="res://Tiny Swords/Factions/Knights/Troops/Warrior/Yellow/warrior_yellow.tres" id="1_fqvds"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fpohx"]
+radius = 21.0
+height = 60.0
+
+[node name="WarriorBody2D" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -32)
+sprite_frames = ExtResource("1_fqvds")
+frame_progress = 0.675519
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -32)
+shape = SubResource("CapsuleShape2D_fpohx")

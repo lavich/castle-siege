@@ -1,0 +1,63 @@
+[gd_scene load_steps=6 format=3 uid="uid://dgg6a47nxtqnu"]
+
+[ext_resource type="PackedScene" uid="uid://b574hujw84x81" path="res://Tiny Swords/Factions/Knights/Troops/Warrior/warrior.tscn" id="1_caewi"]
+[ext_resource type="Texture2D" uid="uid://wtpkml8hqe3m" path="res://elements/archer_man/MiniArcherMan.png" id="4_7g1xj"]
+[ext_resource type="Texture2D" uid="uid://bglk3ritgpux4" path="res://MinifolksHumans/Outline/MiniCavalierMan.png" id="5_r13xt"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqv4n"]
+atlas = ExtResource("4_7g1xj")
+region = Rect2(0, 0, 32, 32)
+margin = Rect2(8, 8, 12, 12)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x58t0"]
+atlas = ExtResource("5_r13xt")
+region = Rect2(0, 0, 32, 32)
+margin = Rect2(8, 8, 12, 12)
+
+[node name="Main" type="Node2D"]
+
+[node name="WarriorBody2D" parent="." instance=ExtResource("1_caewi")]
+position = Vector2(175, 489)
+
+[node name="WarriorBody2D2" parent="." instance=ExtResource("1_caewi")]
+position = Vector2(271, 490)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(181, 364)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="PanelContainer" type="PanelContainer" parent="UI"]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -74.0
+offset_top = -92.0
+offset_right = 74.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="GridContainer" type="GridContainer" parent="UI/PanelContainer/MarginContainer"]
+layout_mode = 2
+columns = 2
+
+[node name="Button" type="Button" parent="UI/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+icon = SubResource("AtlasTexture_dqv4n")
+
+[node name="Button2" type="Button" parent="UI/PanelContainer/MarginContainer/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+icon = SubResource("AtlasTexture_x58t0")
